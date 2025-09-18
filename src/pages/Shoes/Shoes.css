@@ -1,0 +1,81 @@
+.calcados-container {
+  padding: 2rem;
+  text-align: center;
+}
+
+.calcados-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #000;
+}
+
+.calcados-container span {
+    text-decoration: underline;
+    text-decoration-color: #ffcc0b;
+    text-decoration-thickness: 3px;
+}
+
+.cards-grid {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #ffcc0b;
+  border-radius: 8px;
+  padding: 1rem;
+  width: 220px;
+  height: 320px; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.card h2 {
+  font-size: 1.3rem;
+  margin-top: 0.75rem;
+  color: #000;
+}
+
+.contato-shoes {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.contato-shoes p {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  color: #000;
+}
+
+.contato-botao {
+  display: inline-block;
+  background-color: #ffcc0b;
+  color: #000;
+  font-weight: bold;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.contato-botao:hover {
+  background-color: #e6b800;
+}
+
